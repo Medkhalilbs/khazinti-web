@@ -75,7 +75,7 @@
   },
   "privacy": {
     "title": "Privacy Policy",
-    "last_updated": "Last updated: September 2026",
+    "last_updated": "Last updated: December 2026",
     "intro": {
       "title": "Introduction",
       "content": "Khazinti is a personal finance application designed with privacy as a core principle. This policy explains what data is collected, how it is stored, and your rights as a user."
@@ -108,7 +108,7 @@
         "Google AdMob - displays interstitial ads to free users; Premium users see no ads. AdMob may collect advertising identifiers per Google's privacy policy.",
         "Google UMP (User Messaging Platform) - manages GDPR consent for advertising in the EU/EEA",
         "Frankfurter API - provides live currency exchange rates (no personal data sent, only a currency code request)",
-        "Open Exchange Rates API - fallback currency rate provider (no personal data sent)"
+        "ExchangeRate-API - fallback currency rate provider (no personal data sent)"
       ]
     },
     "notifications": {
