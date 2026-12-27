@@ -131,7 +131,6 @@ const toggleTheme = () => {
   z-index: 1000;
   background: var(--bg-nav);
   backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--border-color);
   transition: background-color 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
 }
@@ -300,7 +299,6 @@ const toggleTheme = () => {
   border-top: 1px solid var(--border-color);
   background: var(--bg-nav);
   backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
 }
 
 .mobile-nav-link {

@@ -35,7 +35,7 @@ The platform provides an engaging **Home** experience, a legally compliant **Pri
 To get a local copy up and running, follow these simple steps:
 
 ### Prerequisites
-- Node.js (v18 or higher recommended)
+- Node.js (v22.12 or higher, v24 LTS recommended)
 - npm or yarn
 
 ### Installation
