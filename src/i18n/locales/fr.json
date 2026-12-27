@@ -75,7 +75,7 @@
   },
   "privacy": {
     "title": "Politique de confidentialité",
-    "last_updated": "Dernière mise à jour : septembre 2026",
+    "last_updated": "Dernière mise à jour : décembre 2026",
     "intro": {
       "title": "Introduction",
       "content": "Khazinti est une application de finances personnelles conçue avec la confidentialité comme principe fondamental. Cette politique explique quelles données sont collectées, comment elles sont stockées et vos droits en tant qu'utilisateur."
@@ -108,7 +108,7 @@
         "Google AdMob - affiche des publicités interstitielles aux utilisateurs gratuits ; les utilisateurs Premium ne voient pas de publicités. AdMob peut collecter des identifiants publicitaires conformément à la politique de confidentialité de Google.",
         "Google UMP (plateforme de messagerie utilisateur) - gère le consentement RGPD pour la publicité dans l'UE/EEE",
         "API Frankfurter - fournit des taux de change en direct (aucune donnée personnelle envoyée, seulement une requête de code de devise)",
-        "API Open Exchange Rates - fournisseur de taux de change de secours (aucune donnée personnelle envoyée)"
+        "ExchangeRate-API - fournisseur de taux de change de secours (aucune donnée personnelle envoyée)"
       ]
     },
     "notifications": {
